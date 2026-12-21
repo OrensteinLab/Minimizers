@@ -1,2 +1,4 @@
 temp_tests/
 *.pyc
+__pycache__/
+.ipynb_checkpoints/
